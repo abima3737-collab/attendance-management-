@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employees</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="employeesPage">
+
+<div class="layout">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>ATS</h2>
+        <ul>
+            <li onclick="goPage('employee.html')">🏠 Dashboard</li>
+            <li class="active">👨‍💻 Employees</li>
+            <li onclick="goPage('reports.html')">📊 Reports</li>
+            <li onclick="logout()">🚪 Logout</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+        
+        <h1>Employees 👨‍💻</h1>
+        <div class="container" id="employeeContainer"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+window.onload = function () {
+    loadEmployeesSimple(); // 🔥 important
+}
+</script>
+
+</body>
+</html>

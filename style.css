@@ -1,0 +1,726 @@
+    body {
+        font-family: Arial;
+        background: #f4f6f9;
+        margin: 0;
+    }
+
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        background: #4CAF50;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #45a049;
+    }
+
+    #error {
+        color: red;
+    }
+    .card {
+    background: white;
+    padding: 15px;
+    width: 260px;
+    height: auto;            /* 🔥 முக்கியம் */
+    border-radius: 12px;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    overflow: hidden;       /* 🔥 MAIN FIX */
+}
+    .card button {
+        margin: 5px;
+        padding: 8px 12px;
+        border: none;
+        cursor: pointer;
+        background: #4CAF50;
+        color: white;
+    }
+
+    .card button:hover {
+        background: #45a049;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+        transition: 0.3s;
+    }
+    .history-box {
+        margin-top: 10px;
+        max-height: 150px;   /* 👈 fixed height */
+        overflow-y: auto;    /* 👈 scroll varum */
+        overflow-x: auto;    /* 👈 table cut aagathu */
+        background: #f9f9f9;
+        padding: 10px;
+        border-radius: 8px;
+    }
+    .status.in {
+        background: #dcfce7;
+        color: #166534;
+        padding: 5px 10px;
+        border-radius: 20px;
+    }
+
+    .status.out {
+        background: #fee2e2;
+        color: #991b1b;
+        padding: 5px 10px;
+        border-radius: 20px;
+    }
+
+    .modern-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 12px;
+    }
+
+    .modern-table th, 
+    .modern-table td {
+        padding: 6px;
+        text-align: center;
+        border: 1px solid #ddd; /* 👈 THIS IS THE FIX */
+    }
+    .modern-table th {
+        background: #4f46e5;
+        color: white;
+    }
+
+    .modern-table tr:nth-child(even) {
+        background: #f9fafb;
+    }
+
+    .modern-table tr:hover {
+        background: #e0e7ff;
+    }
+    .navbar {
+        width: 100%;
+        background: linear-gradient(90deg, #4f46e5, #6366f1);
+        color: white;
+        padding: 15px 30px;
+        font-size: 22px;
+        font-weight: bold;
+        text-align: left; /* 👈 left align */
+    }
+    .navbar h2 {
+        margin: 0;
+    }
+
+    .nav-links a {
+        color: white;
+        margin-left: 20px;
+        text-decoration: none;
+    }
+
+    .nav-links a:hover {
+        text-decoration: underline;
+    }
+    .hero {
+        text-align: center;
+        margin-top: 100px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        color: gray;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 20px;
+        background: #4f46e5;
+        color: white;
+        border-radius: 8px;
+        text-decoration: none;
+    }
+    /* ===== SIDEBAR LAYOUT ===== */
+   .layout {
+    display: flex;
+    min-height: 100vh; /* 🔥 change pannunga */
+}
+    /* Sidebar */
+    .sidebar {
+        width: 220px;
+        background: #1e293b;
+        color: white;
+        padding: 20px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 20px;
+    }
+
+    .sidebar ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .sidebar ul li {
+        padding: 10px;
+        cursor: pointer;
+    }
+
+    .sidebar ul li:hover {
+        background: #334155;
+    }
+
+    /* Main content */
+   /* --- EXISTING CODE-LA ITHAI UPDATE PANNUMGA --- */
+.main {
+    flex: 1;
+    padding: 30px;
+    /* Intha background style-ah add pannunga */
+    background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+    /* Add employee box */
+    .add-box {
+        margin-bottom: 20px;
+    }
+
+    .add-box input {
+        padding: 8px;
+        margin-right: 10px;
+    }
+
+    /* Cards layout */
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    /* Sidebar upgrade */
+    .sidebar {
+        width: 230px;
+        background: #0f172a;
+        color: white;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 30px;
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+
+    /* Menu items */
+    .sidebar ul li {
+        padding: 12px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        transition: 0.3s;
+    }
+
+    /* Hover effect */
+    .sidebar ul li:hover {
+        background: #1e293b;
+        transform: translateX(5px);
+    }
+
+    /* Active menu */
+    .sidebar ul li.active {
+        background: #4f46e5;
+    }
+    .card {
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }.card button {
+        margin: 5px;
+        padding: 8px 10px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .card button:hover {
+        transform: scale(1.05);
+    }
+    .card button i {
+        margin-right: 5px;
+    }
+    button {
+        margin: 10px 0;
+    }
+    .dark {
+        background: #111827;
+        color: white;
+    }
+
+    .dark .card {
+        background: #1f2937;
+        color: white;
+    }
+
+    .dark .sidebar {
+        background: #111827;
+    }
+
+    .dark .navbar {
+        background: #111827;
+    }
+
+    .dark .modern-table th {
+        background: #374151;
+    }
+    /* 🌙 DARK MODE FULL STYLE */
+
+    .dark {
+        background: #111827;
+        color: #f9fafb;
+    }
+
+    /* Sidebar */
+    .dark .sidebar {
+        background: #1f2937;
+        color: white;
+    }
+
+    /* Cards */
+    .dark .card {
+        background: #1f2937;
+        color: white;
+        box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+
+    /* Buttons */
+    .dark button {
+        background: #374151;
+        color: white;
+    }
+
+    .dark button:hover {
+        background: #4b5563;
+    }
+
+    /* Table */
+    .dark .modern-table th {
+        background: #374151;
+    }
+
+    .dark .modern-table td {
+        border-bottom: 1px solid #374151;
+    }
+
+    /* Navbar */
+    .dark .navbar {
+        background: #1f2937;
+    }
+    .dark h1,
+    .dark h2,
+    .dark h3,
+    .dark p {
+        color: #f9fafb;
+    }
+    /* 🔥 FORCE employee cards visible */
+    .dark .container {
+        background: transparent;
+    }
+
+    .dark .card {
+        background: #1f2937;
+        color: #f9fafb;
+        border: 1px solid #374151;
+    }.dark .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }/* 🌙 CLEAN DARK MODE (NO BUG) */
+
+    .dark {
+        background: #111827;
+        color: #f9fafb;
+    }
+
+    /* Sidebar */
+    .dark .sidebar {
+        background: #1f2937;
+    }
+
+    /* Navbar */
+    .dark .navbar {
+        background: #1f2937;
+    }
+
+    /* Main area */
+    .dark .main {
+        background: #111827;
+    }
+
+    /* Cards */
+    .dark .card {
+        background: #1f2937;
+        color: #f9fafb;
+        border: 1px solid #374151;
+    }
+
+    /* Text fix */
+    .dark .card h2,
+    .dark .card p,
+    .dark .card h3,
+    .dark span {
+        color: #f9fafb;
+    }
+
+    /* Timer highlight */
+    .dark .card h3 {
+        color: #facc15;
+    }
+
+    /* Status */
+    .dark .status.in {
+        background: #065f46;
+        color: #6ee7b7;
+    }
+
+    .dark .status.out {
+        background: #7f1d1d;
+        color: #fca5a5;
+    }
+
+    /* Table */
+    .dark .modern-table th {
+        background: #374151;
+        color: white;
+    }
+
+    .dark .modern-table td {
+        color: #f9fafb;
+        border: 1px solid #374151;
+    }
+
+    /* History */
+    .dark .history-box {
+        background: #111827;
+        color: #f9fafb;
+    }
+
+    /* Buttons */
+    .dark button {
+        background: #374151;
+        color: white;
+    }
+
+    .dark button:hover {
+        background: #4b5563;
+    }
+    .card h2 {
+        margin-bottom: 10px;
+    }
+
+    .card p {
+        margin: 5px 0;
+    }
+
+    .card button {
+        margin-top: 8px;
+    }
+    .card {
+        gap: 10px; /* 🔥 automatic equal spacing */
+    }
+    td {
+        font-weight: bold;
+    }
+
+    td:contains("Late") {
+        color: red;
+    }
+
+    td:contains("On Time") {
+        color: green;
+    }
+    #employeesPage .card {
+        text-align: center;
+        padding: 15px;
+    }
+    /* 🔥 EMPLOYEE MODERN CARD */
+    #employeesPage .card {
+        background: linear-gradient(135deg, #6366f1, #4f46e5);
+        color: white;
+        padding: 20px;
+        border-radius: 15px;
+        width: 250px;
+
+        text-align: left;
+
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        transition: 0.3s;
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* hover effect */
+    #employeesPage .card:hover {
+        transform: translateY(-8px) scale(1.02);
+    }
+
+    /* name */
+    #employeesPage .card h2 {
+        font-size: 22px;
+        margin-bottom: 5px;
+    }
+
+    /* role */
+    #employeesPage .card p {
+        font-size: 14px;
+        opacity: 0.9;
+    }
+
+    /* 🔥 decorative circle */
+    #employeesPage .card::after {
+        content: "";
+        position: absolute;
+        width: 100px;
+        height: 100px;
+        background: rgba(255,255,255,0.2);
+        border-radius: 50%;
+        top: -30px;
+        right: -30px;
+    }
+    #employeesPage .card {
+    /* ... unga palaya code ... */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+    /* 🔥 SIMPLE MODERN SIDEBAR STYLE (NO LAYOUT CHANGE) */
+
+    .sidebar {
+        background: linear-gradient(180deg, #4f46e5, #4338ca);
+        color: rgb(255, 255, 255);
+    }
+
+    /* Logo */
+    .sidebar h2 {
+        text-align: center;
+        letter-spacing: 1px;
+        margin-bottom: 25px;
+    }
+
+    /* Menu items */
+    .sidebar ul li {
+        padding: 10px;
+        margin-bottom: 10px;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+    /* Hover effect */
+    .sidebar ul li:hover {
+        background: rgba(255,255,255,0.2);
+        transform: translateX(5px);
+    }
+
+    /* Active click feel */
+    .sidebar ul li:active {
+        background: rgba(255,255,255,0.3);
+    }
+    /* Active menu */
+    .sidebar ul li.active {
+        background: white;
+        color: #4f46e5;
+        font-weight: bold;
+    }  
+    .sidebar ul li {
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* 🔥 LEFT GLOW BAR */
+    .sidebar ul li.active::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 5px;
+        background: #22c55e; /* green glow */
+        border-radius: 0 5px 5px 0;
+    }
+    .sidebar ul li {
+        transition: all 0.3s ease;
+    }
+    .sidebar ul li.active {
+        background: rgba(255,255,255,0.15);
+        color: #22c55e;
+        font-weight: bold;
+    }
+    .sidebar ul li i {
+        transition: 0.3s;
+    }
+
+    /* hover */
+    .sidebar ul li:hover i {
+        transform: scale(1.2);
+    }
+
+    /* active */
+    .sidebar ul li.active i {
+        color: #22c55e;
+    }
+    .main h1 {
+        margin-top: 0;
+    }
+    .main {
+        flex: 1;
+        padding: 20px;
+        background: #f1f5f9;
+        
+        display: flex;
+        flex-direction: column;
+    }
+.badge {
+    display: inline-block;
+    padding: 5px 10px;
+    background: #22c55e;
+    color: white;
+    border-radius: 20px;
+    font-size: 12px;
+}
+.badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: white;
+}
+
+/* 🟢 On Time */
+.badge.ontime {
+    background: #22c55e;
+}
+
+/* 🔴 Late */
+.badge.late {
+    background: #ef4444;
+}
+table {
+    width: 100%;
+}
+.history-box {
+    max-height: 150px;
+    overflow-y: auto;
+}
+/* 🔥 HERO SECTION */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 60px;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: #1e293b;
+}
+
+.hero-text p {
+    margin-top: 15px;
+    color: #555;
+    font-size: 16px;
+}
+
+.btn-main {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #4f46e5;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background: #4338ca;
+}
+
+/* 🔥 LOGIN BUTTON */
+.login-btn {
+    background: white;
+    color: #4f46e5;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+/* 🔥 FEATURES */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px 0;
+}
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    width: 200px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+}
+
+/* 🔥 FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #1e293b;
+    color: white;
+}
+/* 🔥 MODERN LOGO */
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* icon style */
+.logo-icon {
+    font-size: 28px;
+    animation: pulse 1.5s infinite;
+}
+
+/* glow effect */
+.logo {
+    color: white;
+    text-shadow: 0 0 8px rgba(255,255,255,0.5);
+}
+
+/* animation */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employees</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>ATS</h2>
+        <ul>
+            <li onclick="goPage('employee.html')">🏠 Dashboard</li>
+            <li onclick="goPage('employees.html')">👨‍💻 Employees</li>
+            <li onclick="goPage('reports.html')">📊 Reports</li>
+            <li onclick="logout()">🚪 Logout</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <h1>Employee Dashboard 👨‍💻</h1>
+
+        <div class="add-box">
+            <input type="text" id="empName" placeholder="Employee Name">
+            <input type="text" id="empRole" placeholder="Role">
+            <button onclick="addEmployee()">Add Employee</button>
+        </div>
+
+        <!-- 🔥 THIS WAS MISSING -->
+        <div class="container" id="employeeContainer"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

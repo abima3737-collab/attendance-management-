@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Attendance | Modern UI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+
+        /* 🌈 NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: #4f46e5;
+            letter-spacing: 1px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #334155;
+            font-weight: 600;
+            margin-left: 30px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #4f46e5;
+        }
+
+        /* 🖼️ HERO SECTION */
+        .hero {
+            height: 90vh; /* Konjam height kuraichu iruken cards keela vara */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), 
+                        url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80&w=1600');
+            background-size: cover;
+            background-position: center;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #818cf8;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin-bottom: 40px;
+            color: #cbd5e1;
+        }
+
+        .btn-grad {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            padding: 18px 45px;
+            color: white;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 12px;
+            font-size: 18px;
+            box-shadow: 0 10px 25px rgba(79, 70, 229, 0.4);
+            transition: 0.4s;
+        }
+
+        .btn-grad:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(124, 58, 237, 0.5);
+        }
+
+        /* 📦 FEATURES SECTION (Ippo ithu thaniya keela irukkum) */
+        .features-section {
+            padding: 100px 10%;
+            background-color: #f8fafc;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: #0f172a;
+        }
+
+        .features-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 24px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: all 0.3s ease;
+            border: 1px solid #f1f5f9;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+            border-color: #e2e8f0;
+        }
+
+        .card-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+            background: #f1f5f9;
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            border-radius: 50%;
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+        }
+
+        .card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #1e293b;
+        }
+
+        .card p {
+            color: #64748b;
+            line-height: 1.6;
+        }
+        
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">🎯 Smart Attendance </div>
+        <div class="nav-links">
+            <a href="login.html" class="nav-link" style="color: #4f46e5;">Login</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Managing Attendance <br><span>Made Digital</span></h1>
+        <p>A fast, secure, and smart way to track attendance. Replace your manual registers with our automated system.</p>
+        <a href="login.html" class="btn-grad">Launch Dashboard</a>
+    </section>
+
+    <section class="features-section">
+        <div class="section-title">
+            <h2>Why Choose Us?</h2>
+        </div>
+        
+        <div class="features-grid">
+            <div class="card">
+                <span class="card-icon">⚡</span>
+                <h3>Real-time Tracking</h3>
+                <p>Instant updates on employee or student presence without any delay.</p>
+            </div>
+
+            <div class="card">
+                <span class="card-icon">📊</span>
+                <h3>Deep Analytics</h3>
+                <p>Generate detailed weekly and monthly reports with just one click.</p>
+            </div>
+
+            <div class="card">
+                <span class="card-icon">🛡️</span>
+                <h3>High Security</h3>
+                <p>Advanced encryption ensures your attendance data is never compromised.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
